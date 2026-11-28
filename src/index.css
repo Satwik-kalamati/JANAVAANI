@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* JANAVAANI White & Green Civic Design System */
+    --jv-primary: #00635C;
+    --jv-primary-hover: #064E3B;
+    --jv-secondary: #15803D;
+    --jv-secondary-hover: #166534;
+    --jv-dark: #064E3B;
+
+    --jv-bg: #FFFFFF;
+    --jv-surface: #FFFFFF;
+    --jv-surface-muted: #F4FAF6;
+    --jv-surface-accent: #E8F5E9;
+    --jv-border: #DCE8DF;
+
+    --jv-text: #17251D;
+    --jv-text-muted: #64748B;
+
+    /* Semantic Status Colors (Red for errors, Amber for warnings preserved) */
+    --jv-success-bg: #E8F5E9;
+    --jv-success-border: #15803D;
+    --jv-success-text: #064E3B;
+
+    --jv-warn-bg: #FFFBEB;
+    --jv-warn-border: #D97706;
+    --jv-warn-text: #92400E;
+
+    --jv-danger-bg: #FEF2F2;
+    --jv-danger-border: #DC2626;
+    --jv-danger-text: #991B1B;
+  }
+
+  .high-contrast {
+    --jv-primary: #10B981;
+    --jv-primary-hover: #34D399;
+    --jv-secondary: #22C55E;
+    --jv-secondary-hover: #4ADE80;
+    --jv-dark: #052E16;
+
+    --jv-bg: #000000;
+    --jv-surface: #0A0F0C;
+    --jv-surface-muted: #111A15;
+    --jv-surface-accent: #052E16;
+    --jv-border: #4ADE80;
+
+    --jv-text: #FFFFFF;
+    --jv-text-muted: #E2E8F0;
+
+    --jv-success-bg: #052E16;
+    --jv-success-border: #4ADE80;
+    --jv-success-text: #86EFAC;
+
+    --jv-warn-bg: #2E1F00;
+    --jv-warn-border: #FBBF24;
+    --jv-warn-text: #FDE68A;
+
+    --jv-danger-bg: #360505;
+    --jv-danger-border: #F87171;
+    --jv-danger-text: #FCA5A5;
+  }
+
+  html {
+    font-size: 18px;
+    font-family: "Plus Jakarta Sans", "Noto Sans Telugu", "Noto Sans Devanagari", system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--jv-bg);
+    color: var(--jv-text);
+    font-size: 18px;
+    line-height: 1.55;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-size: 18px;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--jv-secondary);
+    outline-offset: 2px;
+  }
+}
+
+/* Live audio waveform animation */
+@keyframes jv-wave {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.jv-wave-bar {
+  animation: jv-wave 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Tactile pulse ring for active mic */
+@keyframes jv-mic-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+.jv-mic-ring {
+  animation: jv-mic-ring 1.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jv-wave-bar,
+  .jv-mic-ring {
+    animation: none;
+  }
+}
+
+.high-contrast .jv-primary-btn {
+  color: #000000 !important;
+  font-weight: 700;
+}
+
+.high-contrast .jv-card {
+  border-width: 2px;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}

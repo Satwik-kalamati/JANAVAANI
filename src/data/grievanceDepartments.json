@@ -1,0 +1,128 @@
+[
+  {
+    "id": "revenue",
+    "name": {
+      "te": "రెవెన్యూ శాఖ (తహశీల్దార్ / మీసేవ)",
+      "hi": "राजस्व विभाग (तहसीलदार / मीसेवा)",
+      "en": "Revenue Department (Tahsildar / MeeSeva)"
+    },
+    "officerTitle": {
+      "te": "గౌరవ తహశీల్దార్ గారికి",
+      "hi": "माननीय तहसीलदार महोदय को",
+      "en": "To The Tahsildar / Revenue Officer"
+    },
+    "helpline": "1902",
+    "portal": "https://meekosam.ap.gov.in",
+    "slaDays": 15,
+    "verificationStatus": "requires_official_confirmation",
+    "keywords": ["income", "caste", "certificate", "meeseva", "vro", "land", "passbook", "patta", "ఆదాయ", "కుల", "పట్టా", "మీసేవ", "భూమి", "తహశీల్దార్", "आय", "जाति", "जमीन", "तहसीलदार", "delay", "pending"]
+  },
+  {
+    "id": "serp_pension",
+    "name": {
+      "te": "గ్రామీణ పేదరిక నిర్మూలన సంస్థ — SERP (పెన్షన్ శాఖ)",
+      "hi": "ग्रामीण गरीबी उन्मूलन सोसायटी — SERP (पेंशन विभाग)",
+      "en": "SERP / Social Security Pensions Department"
+    },
+    "officerTitle": {
+      "te": "గౌరవ MPDO / పెన్షన్ విభాగం అధికారి గారికి",
+      "hi": "माननीय MPDO / पेंशन अधिकारी महोदय को",
+      "en": "To The MPDO / Social Security Pension Officer"
+    },
+    "helpline": "1902",
+    "portal": "https://sspensions.ap.gov.in",
+    "slaDays": 7,
+    "verificationStatus": "requires_official_confirmation",
+    "keywords": ["pension", "old age", "widow", "disability", "pinchani", "పెన్షన్", "పింఛన్", "పింఛను", "వృద్ధాప్య", "వితంతు", "దివ్యాంగ", "पेंशन", "वृद्धावस्था", "विधवा"]
+  },
+  {
+    "id": "civil_supplies",
+    "name": {
+      "te": "పౌర సరఫరాల శాఖ (రేషన్ / రైస్ కార్డు)",
+      "hi": "नागरिक आपूर्ति विभाग (राशन / राइस कार्ड)",
+      "en": "Civil Supplies Department (Ration / Rice Card)"
+    },
+    "officerTitle": {
+      "te": "గౌరవ పౌర సరఫరాల అధికారి (CSO) గారికి",
+      "hi": "माननीय नागरिक आपूर्ति अधिकारी को",
+      "en": "To The Civil Supplies Officer (CSO)"
+    },
+    "helpline": "1967",
+    "portal": "https://epds1.ap.gov.in",
+    "slaDays": 10,
+    "verificationStatus": "requires_official_confirmation",
+    "keywords": ["ration", "rice", "dealer", "biyyam", "shop", "రేషన్", "బియ్యం", "రైస్", "డీలర్", "राशन", "चावल", "डीलर"]
+  },
+  {
+    "id": "social_welfare",
+    "name": {
+      "te": "సాంఘిక సంక్షేమ & జ్ఞానభూమి స్కాలర్‌షిప్ శాఖ",
+      "hi": "समाज कल्याण एवं ज्ञानभूमि छात्रवृत्ति विभाग",
+      "en": "Social Welfare & Jnanabhumi Scholarship Department"
+    },
+    "officerTitle": {
+      "te": "గౌరవ జిల్లా సాంఘిక సంక్షేమ అధికారి గారికి",
+      "hi": "माननीय जिला समाज कल्याण अधिकारी को",
+      "en": "To The District Social Welfare Officer"
+    },
+    "helpline": "1902",
+    "portal": "https://jnanabhumi.ap.gov.in",
+    "slaDays": 15,
+    "verificationStatus": "requires_official_confirmation",
+    "keywords": ["scholarship", "vidya deevena", "jnanabhumi", "hostel", "fee", "college", "స్కాలర్‌షిప్", "విద్యా దీవెన", "ఫీజు", "హాస్టల్", "छात्रवृत्ति", "फीस"]
+  },
+  {
+    "id": "health_aarogyasri",
+    "name": {
+      "te": "వైద్య, ఆరోగ్య & ఆరోగ్యశ్రీ ట్రస్ట్",
+      "hi": "चिकित्सा, स्वास्थ्य एवं आरोग्यश्री ट्रस्ट",
+      "en": "Health Department & Aarogyasri / Dr. NTR Vaidya Seva Trust"
+    },
+    "officerTitle": {
+      "te": "గౌరవ జిల్లా ఆరోగ్యశ్రీ కోఆర్డినేటర్ గారికి",
+      "hi": "माननीय जिला आरोग्यश्री समन्वयक को",
+      "en": "To The District Health Trust Coordinator"
+    },
+    "helpline": "104",
+    "portal": "https://ysraarogyasri.ap.gov.in",
+    "slaDays": 3,
+    "verificationStatus": "requires_official_confirmation",
+    "keywords": ["hospital", "doctor", "aarogyasri", "treatment", "medicine", "health", "ఆసుపత్రి", "ఆరోగ్యశ్రీ", "డాక్టర్", "వైద్యం", "మందులు", "अस्पताल", "इलाज", "आरोग्यश्री"]
+  },
+  {
+    "id": "panchayat_municipal",
+    "name": {
+      "te": "పంచాయతీ రాజ్ / పురపాలక శాఖ (నీరు, రోడ్లు, వీధి దీపాలు)",
+      "hi": "पंचायती राज / नगर पालिका विभाग (पानी, सड़क, स्ट्रीट लाइट)",
+      "en": "Panchayat Raj / Municipal Administration (Water, Roads, Streetlights)"
+    },
+    "officerTitle": {
+      "te": "గౌరవ పంచాయతీ కార్యదర్శి / మున్సిపల్ కమిషనర్ గారికి",
+      "hi": "माननीय पंचायत सचिव / नगर आयुक्त को",
+      "en": "To The Panchayat Secretary / Municipal Commissioner"
+    },
+    "helpline": "1902",
+    "portal": "https://meekosam.ap.gov.in",
+    "slaDays": 7,
+    "verificationStatus": "requires_official_confirmation",
+    "keywords": ["water", "road", "drainage", "street light", "garbage", "tap", "నీరు", "తాగునీరు", "రోడ్డు", "డ్రైనేజీ", "వీధి దీపాలు", "చెత్త", "पानी", "सड़क", "नाली", "कचरा"]
+  },
+  {
+    "id": "electricity",
+    "name": {
+      "te": "విద్యుత్ శాఖ (APSPDCL / APEPDCL / APCPDCL)",
+      "hi": "विद्युत विभाग (APSPDCL / APEPDCL)",
+      "en": "AP Electricity Utility (APSPDCL / APEPDCL / APCPDCL)"
+    },
+    "officerTitle": {
+      "te": "గౌరవ అసిస్టెంట్ ఇంజనీర్ (విద్యుత్) గారికి",
+      "hi": "माननीय सहायक अभियंता (विद्युत) को",
+      "en": "To The Assistant Engineer (Electricity)"
+    },
+    "helpline": "1912",
+    "portal": "https://apspdcl.in",
+    "slaDays": 3,
+    "verificationStatus": "requires_official_confirmation",
+    "keywords": ["power", "current", "electricity", "transformer", "meter", "bill", "కరెంట్", "విద్యుత్", "ట్రాన్స్ఫార్మర్", "బిల్లు", "बिजली", "मीटर", "बिल"]
+  }
+]

@@ -1,0 +1,33 @@
+# Dependencies & build output
+node_modules
+dist
+build
+coverage
+
+# Environment & secrets (never bake into image)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+
+# Version control & IDE metadata
+.git
+.gitignore
+.vscode
+.idea
+.DS_Store
+
+# Logs, tests, and local citizen exports
+*.log
+npm-debug.log*
+yarn-debug.log*
+*.tmp
+*.temp
+*.pdf
+tests
+README.md
+CONTRIBUTIONS.md

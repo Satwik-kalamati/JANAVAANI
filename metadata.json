@@ -1,0 +1,6 @@
+{
+  "name": "JANAVAANI — AP Voice Public-Service Assistant",
+  "description": "Voice-first public-service assistant for Andhra Pradesh citizens. Your voice is your form. Your language is your access.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "income_certificate",
+    "icon": "file-text",
+    "name": {
+      "te": "ఆదాయ ధృవీకరణ పత్రం",
+      "hi": "आय प्रमाण पत्र",
+      "en": "Income Certificate"
+    },
+    "shortName": {
+      "te": "ఆదాయ పత్రం",
+      "hi": "आय प्रमाण",
+      "en": "Income Cert."
+    },
+    "summary": {
+      "te": "స్కాలర్‌షిప్, ఫీజు రీయింబర్స్‌మెంట్ మరియు సంక్షేమ పథకాల కోసం కుటుంబ వార్షిక ఆదాయాన్ని ధృవీకరించే రెవెన్యూ పత్రం.",
+      "hi": "छात्रवृत्ति, शुल्क प्रतिपूर्ति और कल्याण योजनाओं के लिए परिवार की वार्षिक आय का राजस्व प्रमाण पत्र।",
+      "en": "Revenue Department certificate documenting annual family income for scholarships, fee reimbursement, and welfare schemes."
+    },
+    "spokenSummary": {
+      "te": "ఆదాయ ధృవీకరణ పత్రం రెవెన్యూ శాఖ ద్వారా జారీ చేయబడుతుంది. స్కాలర్‌షిప్ మరియు సంక్షేమ పథకాలకు ఇది అవసరం. సాధారణ రుసుము నలభై ఐదు రూపాయలు, సుమారు ఏడు పని దినాల్లో వస్తుంది. తాజా రుసుమును మీసేవ లేదా సచివాలయంలో నిర్ధారించుకోండి.",
+      "hi": "आय प्रमाण पत्र राजस्व विभाग द्वारा जारी किया जाता है। यह छात्रवृत्ति और सरकारी योजनाओं के लिए आवश्यक है। सामान्य शुल्क लगभग पैंतालीस रुपये है और सात कार्य दिवस लगते हैं। कृपया नजदीकी सचिवालयम में पुष्टि करें।",
+      "en": "Income Certificate is issued by the AP Revenue Department for scholarships and welfare schemes. Typical MeeSeva fee is around 45 rupees and processing usually takes about 7 working days. Please confirm the latest fee at your Sachivalayam or MeeSeva counter."
+    },
+    "synonyms": [
+      "income",
+      "income certificate",
+      "aadayam",
+      "aadaya",
+      "aadayam patram",
+      "aadaya dhruveekarana",
+      "ఆదాయం",
+      "ఆదాయ",
+      "ఆదాయ ధృవీకరణ",
+      "ఆదాయ పత్రం",
+      "సంపాదన పత్రం",
+      "ఇన్‌కమ్",
+      "ఇన్కమ్",
+      "ఇన్కమ్ సర్టిఫికేట్",
+      "आय",
+      "आय प्रमाण",
+      "आमदनी",
+      "salary certificate",
+      "scholarship certificate"
+    ],
+    "relatedServiceIds": ["vidya_deevena", "ration_card"],
+    "fee": {
+      "te": "సుమారు ₹45 (మీసేవ / గ్రామ సచివాలయం — కౌంటర్ వద్ద నిర్ధారించుకోండి)",
+      "hi": "लगभग ₹45 (मीसेवा / ग्राम सचिवालयम — काउंटर पर पुष्टि करें)",
+      "en": "Typically ₹45 (MeeSeva / Grama-Ward Sachivalayam — confirm current fee at counter)"
+    },
+    "timeline": {
+      "te": "సుమారు 7 పని దినాలు",
+      "hi": "लगभग 7 कार्य दिवस",
+      "en": "Typically 7 working days"
+    },
+    "location": {
+      "te": "గ్రామ / వార్డు సచివాలయం లేదా మీసేవ కేంద్రం",
+      "hi": "ग्राम / वार्ड सचिवालयम या मीसेवा केंद्र",
+      "en": "Grama / Ward Sachivalayam or MeeSeva Centre"
+    },
+    "steps": [
+      {
+        "te": "దగ్గరలోని గ్రామ/వార్డు సచివాలయం లేదా మీసేవ కేంద్రానికి ఒరిజినల్ డాక్యుమెంట్లతో వెళ్లండి.",
+        "hi": "नजदीकी ग्राम/वार्ड सचिवालयम या मीसेवा केंद्र पर मूल दस्तावेजों के साथ जाएं।",
+        "en": "Visit your nearest Grama/Ward Sachivalayam or MeeSeva centre with original documents."
+      },
+      {
+        "te": "డిజిటల్ అసిస్టెంట్ సహాయంతో ఆదాయ దరఖాస్తు ఫారం నమోదు చేసి, అధికారిక రసీదు తీసుకోండి.",
+        "hi": "डिजिटल असिस्टेंट की मदद से आवेदन दर्ज करें और आधिकारिक रसीद लें।",
+        "en": "Submit the application through the Digital Assistant and collect the official acknowledgement receipt."
+      },
+      {
+        "te": "విఆర్‌ఓ (VRO) పరిశీలన తర్వాత తహశీల్దార్ డిజిటల్ సంతకంతో పత్రం ఆమోదించబడుతుంది.",
+        "hi": "वीआरओ (VRO) जांच के बाद तहसीलदार के डिजिटल हस्ताक्षर से प्रमाण पत्र स्वीकृत होता है।",
+        "en": "After VRO field inquiry, the Tahsildar approves and digitally signs the certificate."
+      },
+      {
+        "te": "SMS వచ్చిన తర్వాత సచివాలయం లేదా మీసేవ నుండి ప్రింట్ తీసుకోండి.",
+        "hi": "SMS आने के बाद सचिवालयम या मीसेवा से प्रिंट प्राप्त करें।",
+        "en": "Once you receive the SMS alert, collect the signed print from Sachivalayam or MeeSeva."
+      }
+    ],
+    "rules": {
+      "ruleId": "AP-REV-INC-01",
+      "description": {
+        "te": "ఆంధ్రప్రదేశ్ నివాసితులై ఉండాలి. స్కాలర్‌షిప్/బీపీఎల్ ప్రయోజనాల కోసం వార్షిక కుటుంబ ఆదాయం సాధారణంగా ₹2,50,000 లోపు ఉండాలి (సాధారణ అవసరాలకు ఇతర ఆదాయ కుటుంబాలు కూడా ఆదాయ పత్రం పొందవచ్చు).",
+        "hi": "आंध्र प्रदेश का निवासी होना चाहिए। छात्रवृत्ति/कल्याण लाभ के लिए वार्षिक पारिवारिक आय सामान्यतः ₹2,50,000 से कम होनी चाहिए।",
+        "en": "Must reside in Andhra Pradesh. Annual family income up to ₹2,50,000 generally meets scholarship/BPL thresholds; higher-income households can still apply for a general Income Certificate."
+      },
+      "maxAnnualIncome": 250000,
+      "requiresCourse": false,
+      "requiresApDistrict": true,
+      "specialNotes": {
+        "te": "విద్యా దీవెన స్కాలర్‌షిప్ కోసం కుటుంబ వార్షిక ఆదాయం ₹2,50,000 లోపు ఉన్నట్లు ఆదాయ పత్రం లేదా రైస్ కార్డు అవసరం.",
+        "hi": "विद्या दीवेना छात्रवृत्ति के लिए वार्षिक पारिवारिक आय ₹2,50,000 से कम होना आवश्यक है।",
+        "en": "For post-matric scholarship eligibility, confirm the current income ceiling (commonly ₹2,50,000/year) on the official portal."
+      }
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "te": "దరఖాస్తుదారు & తల్లిదండ్రుల ఆధార్ కార్డు",
+          "hi": "आवेदक और माता-पिता का आधार कार्ड",
+          "en": "Applicant & Parent Aadhaar Card"
+        },
+        "required": true,
+        "note": {
+          "te": "ఒరిజినల్ మరియు జిరాక్స్ కాపీ",
+          "hi": "मूल और फोटोकॉपी",
+          "en": "Original for verification + photocopy"
+        },
+        "synonyms": ["aadhaar", "aadhar", "ఆధార్", "आधार", "id card"]
+      },
+      {
+        "id": "rice_card",
+        "name": {
+          "te": "రైస్ కార్డు / రేషన్ కార్డు",
+          "hi": "राइस कार्ड / राशन कार्ड",
+          "en": "Rice Card / Ration Card"
+        },
+        "required": true,
+        "note": {
+          "te": "కుటుంబ సభ్యుల పేర్లు కనిపించే కాపీ",
+          "hi": "परिवार के सदस्यों के नाम वाली कॉपी",
+          "en": "Copy showing family members"
+        },
+        "synonyms": ["ration", "rice card", "రేషన్", "రైస్", "బియ్యం కార్డు", "राशन"]
+      },
+      {
+        "id": "passport_photo",
+        "name": {
+          "te": "పాస్‌పోర్ట్ సైజు ఫోటో (2)",
+          "hi": "पासपोर्ट साइज फोटो (2)",
+          "en": "Passport Size Photos (2)"
+        },
+        "required": true,
+        "note": {
+          "te": "ఇటీవల తీసిన స్పష్టమైన ఫోటో",
+          "hi": "हाल की स्पष्ट फोटो",
+          "en": "Recent clear colour photograph"
+        },
+        "synonyms": ["photo", "passport", "ఫోటో", "फोटो"]
+      },
+      {
+        "id": "self_declaration",
+        "name": {
+          "te": "ఆదాయ స్వీయ ధృవీకరణ పత్రం (Application Form)",
+          "hi": "आय स्व-घोषणा पत्र (आवेदन फॉर्म)",
+          "en": "Signed Income Application & Self-Declaration"
+        },
+        "required": true,
+        "note": {
+          "te": "సచివాలయంలో లభిస్తుంది",
+          "hi": "सचिवालयम में उपलब्ध",
+          "en": "Available at Sachivalayam / MeeSeva counter"
+        },
+        "synonyms": ["form", "declaration", "అప్లికేషన్", "ఫారం", "फॉर्म"]
+      },
+      {
+        "id": "bonafide_study",
+        "name": {
+          "te": "కాలేజీ బోనఫైడ్ / స్టడీ సర్టిఫికేట్ (స్కాలర్‌షిప్ కోసం)",
+          "hi": "कॉलेज बोनाफाइड / स्टडी सर्टिफिकेट (छात्रवृत्ति के लिए)",
+          "en": "College Bonafide / Study Certificate (for scholarship)"
+        },
+        "required": false,
+        "note": {
+          "te": "విద్యార్థుల స్కాలర్‌షిప్ ప్రయోజనం అయితే జతచేయండి",
+          "hi": "छात्रवृत्ति उद्देश्य के लिए संलग्न करें",
+          "en": "Attach when applying for student scholarship"
+        },
+        "synonyms": ["bonafide", "study", "college", "బోనఫైడ్", "కాలేజీ", "బోనఫైడ్ సర్టిఫికేట్"]
+      }
+    ],
+    "source": {
+      "department": "Revenue Department, Govt. of Andhra Pradesh",
+      "document": "AP MeeSeva / Grama-Ward Sachivalayam Citizen Service Charter (Reference)",
+      "link": "https://vswsonline.ap.gov.in",
+      "verificationStatus": "requires_official_confirmation",
+      "lastVerified": null,
+      "verificationNote": {
+        "te": "అధికారిక పోర్టల్ సూచన — తాజా రుసుము మరియు నిబంధనలను vswsonline.ap.gov.in లో నిర్ధారించుకోండి.",
+        "hi": "आधिकारिक पोर्टल संदर्भ — नवीनतम शुल्क और नियम vswsonline.ap.gov.in पर जांचें।",
+        "en": "Official portal reference (not live-verified) — confirm latest fee, G.O., and timelines on vswsonline.ap.gov.in."
+      }
+    },
+    "formFields": [
+      {
+        "id": "applicantName",
+        "label": { "te": "దరఖాస్తుదారు పూర్తి పేరు", "hi": "आवेदक का पूरा नाम", "en": "Applicant Full Name" },
+        "spokenPrompt": { "te": "దరఖాస్తుదారు పూర్తి పేరు చెప్పండి.", "hi": "आवेदक का पूरा नाम बताइए।", "en": "Please say the applicant's full name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "parentName",
+        "label": { "te": "తండ్రి లేదా తల్లి పేరు", "hi": "पिता या माता का नाम", "en": "Father or Mother Name" },
+        "spokenPrompt": { "te": "తండ్రి లేదా తల్లి పేరు చెప్పండి.", "hi": "पिता या माता का नाम बताइए।", "en": "Please say father or mother's name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "mobile",
+        "label": { "te": "మొబైల్ నంబర్ (10 అంకెలు)", "hi": "मोबाइल नंबर (10 अंक)", "en": "Mobile Number (10 digits)" },
+        "spokenPrompt": { "te": "మీ పది అంకెల మొబైల్ నంబర్ చెప్పండి.", "hi": "अपना दस अंकों का मोबाइल नंबर बताइए।", "en": "Please say your 10-digit mobile number." },
+        "type": "phone",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "aadhaarLast4",
+        "label": { "te": "ఆధార్ చివరి 4 అంకెలు (పూర్తి నంబర్ అవసరం లేదు)", "hi": "आधार के अंतिम 4 अंक (पूरा नंबर न दें)", "en": "Aadhaar Last 4 Digits Only" },
+        "spokenPrompt": { "te": "భద్రత కోసం ఆధార్ చివరి నాలుగు అంకెలు మాత్రమే చెప్పండి.", "hi": "सुरक्षा के लिए आधार के केवल अंतिम चार अंक बताइए।", "en": "For privacy, say only the last 4 digits of your Aadhaar." },
+        "type": "aadhaar4",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "district",
+        "label": { "te": "జిల్లా", "hi": "जिला", "en": "District" },
+        "spokenPrompt": { "te": "మీ జిల్లా పేరు చెప్పండి.", "hi": "अपने जिले का नाम बताइए।", "en": "Please say your district name." },
+        "type": "district",
+        "required": true
+      },
+      {
+        "id": "annualIncome",
+        "label": { "te": "వార్షిక కుటుంబ ఆదాయం (₹)", "hi": "वार्षिक पारिवारिक आय (₹)", "en": "Annual Family Income (₹)" },
+        "spokenPrompt": { "te": "కుటుంబ వార్షిక ఆదాయం ఎంత రూపాయలో చెప్పండి.", "hi": "परिवार की वार्षिक आय कितने रुपये है?", "en": "What is your annual family income in rupees?" },
+        "type": "number",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "purpose",
+        "label": { "te": "అవసరమైన ప్రయోజనం", "hi": "आवेदन का उद्देश्य", "en": "Purpose" },
+        "spokenPrompt": { "te": "ఈ పత్రం ఏ అవసరం కోసం కావాలి? ఉదాహరణకు స్కాలర్‌షిప్.", "hi": "यह प्रमाण पत्र किस काम के लिए चाहिए? जैसे छात्रवृत्ति।", "en": "What is the purpose? For example, scholarship." },
+        "type": "text",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "vidya_deevena",
+    "icon": "graduation-cap",
+    "name": {
+      "te": "విద్యా దీవెన / పోస్ట్-మెట్రిక్ ఫీజు రీయింబర్స్‌మెంట్",
+      "hi": "विद्या दीवेना / पोस्ट-मैट्रिक शुल्क प्रतिपूर्ति",
+      "en": "Vidya Deevena / Post-Matric Fee Reimbursement"
+    },
+    "shortName": {
+      "te": "విద్యా దీవెన",
+      "hi": "विद्या दीवेना",
+      "en": "Vidya Deevena"
+    },
+    "summary": {
+      "te": "ఐటిఐ, పాలిటెక్నిక్, డిగ్రీ, బి.టెక్, పిజి చదువుతున్న అర్హులైన విద్యార్థులకు ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ సహాయం.",
+      "hi": "आईटीआई, पॉलिटेक्निक, डिग्री, बी.टेक और पीजी छात्रों के लिए शुल्क प्रतिपूर्ति सहायता।",
+      "en": "Post-matric tuition fee reimbursement assistance for eligible AP students in ITI, Polytechnic, Degree, B.Tech, and PG courses."
+    },
+    "spokenSummary": {
+      "te": "విద్యా దీవెన పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ ద్వారా డిగ్రీ, బిటెక్, పాలిటెక్నిక్ విద్యార్థులకు ట్యూషన్ ఫీజు సహాయం అందుతుంది. కుటుంబ వార్షిక ఆదాయం రెండు లక్షల యాభై వేల లోపు ఉండాలి. దరఖాస్తు సాధారణంగా ఉచితం.",
+      "hi": "विद्या दीवेना छात्रवृत्ति में डिग्री, बीटेक और पॉलिटेक्निक छात्रों को ट्यूशन फीस सहायता मिलती है। पारिवारिक आय दो लाख पचास हजार से कम होनी चाहिए। आवेदन निःशुल्क है।",
+      "en": "Vidya Deevena post-matric scholarship supports tuition fees for ITI, Polytechnic, Degree, B.Tech, and PG students from AP families with annual income up to 2.5 lakh rupees. Application is typically free."
+    },
+    "synonyms": [
+      "vidya deevena",
+      "jvd",
+      "scholarship",
+      "fee reimbursement",
+      "fees",
+      "college fee",
+      "విద్యా దీవెన",
+      "స్కాలర్‌షిప్",
+      "స్కాలర్షిప్",
+      "ఫీజు",
+      "చదువు",
+      "కాలేజీ ఫీజు",
+      "బాలిక స్కాలర్షిప్",
+      "छात्रवृत्ति",
+      "विद्या दीवेना",
+      "फीस माफी",
+      "vasathi deevena"
+    ],
+    "relatedServiceIds": ["income_certificate", "caste_certificate"],
+    "fee": {
+      "te": "ఉచితం (₹0 — జ్ఞానభూమి / సచివాలయం)",
+      "hi": "निःशुल्क (₹0 — ज्ञानभूमि / सचिवालयम)",
+      "en": "Free (₹0 — Jnanabhumi / Sachivalayam — confirm on official portal)"
+    },
+    "timeline": {
+      "te": "కళాశాల ధృవీకరణ తర్వాత ప్రభుత్వ షెడ్యూల్ ప్రకారం విడుదల",
+      "hi": "कॉलेज सत्यापन के बाद सरकारी शेड्यूल के अनुसार भुगतान",
+      "en": "Released per state schedule after college & Sachivalayam verification"
+    },
+    "location": {
+      "te": "జ్ఞానభూమి పోర్టల్ (కళాశాల ద్వారా) & గ్రామ/వార్డు సచివాలయం",
+      "hi": "ज्ञानभूमि पोर्टल (कॉलेज द्वारा) और ग्राम/वार्ड सचिवालयम",
+      "en": "Jnanabhumi Portal (via College) & Grama/Ward Sachivalayam"
+    },
+    "steps": [
+      {
+        "te": "మీ కళాశాలలో అడ్మిషన్ పొందిన తర్వాత జ్ఞానభూమి పోర్టల్‌లో విద్యార్థి వివరాలు నమోదు చేయించండి.",
+        "hi": "कॉलेज प्रवेश के बाद ज्ञानभूमि पोर्टल पर छात्र विवरण दर्ज कराएं।",
+        "en": "Ensure your college registers your admission on the AP Jnanabhumi portal."
+      },
+      {
+        "te": "తల్లి లేదా విద్యార్థి పేరుతో ఆధార్ లింక్ అయిన బ్యాంక్ ఖాతా (NPCI మ్యాపింగ్) ఉందో లేదో సరిచూసుకోండి.",
+        "hi": "माता या छात्र के नाम से आधार-लिंक बैंक खाता (NPCI मैपिंग) सुनिश्चित करें।",
+        "en": "Confirm the required bank account is Aadhaar-seeded and NPCI mapped."
+      },
+      {
+        "te": "గ్రామ/వార్డు సచివాలయంలో బయోమెట్రిక్ eKYC పూర్తి చేయండి.",
+        "hi": "ग्राम/वार्ड सचिवालयम में बायोमेट्रिक eKYC पूरा करें।",
+        "en": "Complete biometric eKYC at the Grama/Ward Sachivalayam."
+      },
+      {
+        "te": "నిర్దేశిత హాజరు (సాధారణంగా 75%) మరియు కళాశాల ధృవీకరణ తర్వాత ఫీజు విడుదల అవుతుంది.",
+        "hi": "आवश्यक उपस्थिति (सामान्यतः 75%) और कॉलेज सत्यापन के बाद भुगतान जारी होता है।",
+        "en": "After required attendance (commonly 75%) and verification, reimbursement is processed."
+      }
+    ],
+    "rules": {
+      "ruleId": "AP-SW-JVD-02",
+      "description": {
+        "te": "కుటుంబ వార్షిక ఆదాయం ₹2,50,000 లోపు ఉండాలి. విద్యార్థి ITI, Polytechnic, Degree, B.Tech, M.Tech, MBA, MCA లేదా పోస్ట్-మెట్రిక్ కోర్సులో చదువుతూ ఉండాలి. ఆంధ్రప్రదేశ్ నివాసితులై ఉండాలి.",
+        "hi": "वार्षिक पारिवारिक आय ₹2,50,000 से कम होनी चाहिए और छात्र पोस्ट-मैट्रिक कोर्स (ITI, Polytechnic, Degree, B.Tech, PG) में अध्ययनरत होना चाहिए।",
+        "en": "Annual family income must be ₹2,50,000 or less, student must be enrolled in an eligible post-matric course (ITI, Polytechnic, Degree, B.Tech, PG), and family must reside in AP."
+      },
+      "maxAnnualIncome": 250000,
+      "requiresCourse": true,
+      "eligibleCourses": ["iti", "polytechnic", "diploma", "degree", "bsc", "bcom", "ba", "btech", "b.tech", "engineering", "mbbs", "pharmacy", "pg", "mtech", "mba", "mca", "inter", "intermediate"],
+      "requiresApDistrict": true,
+      "specialNotes": {
+        "te": "ప్రభుత్వ ఉద్యోగులు, ఆదాయపు పన్ను చెల్లించేవారు లేదా 4 చక్రాల వాహనం ఉన్నవారు సాధారణంగా అనర్హులు (టాక్సీ/ఆటో/ట్రాక్టర్ మినహాయింపు — తాజా మార్గదర్శకాలు పోర్టల్‌లో చూడండి).",
+        "hi": "सरकारी कर्मचारी, आयकर दाता या चार पहिया वाहन स्वामी (टैक्सी/ऑटो/ट्रैक्टर छोड़कर) सामान्यतः पात्र नहीं हैं।",
+        "en": "Government employees, income-tax payers, and private four-wheeler owners are generally excluded; confirm current exclusions on Jnanabhumi."
+      }
+    },
+    "documents": [
+      {
+        "id": "income_cert_doc",
+        "name": {
+          "te": "ఆదాయ ధృవీకరణ పత్రం లేదా రైస్ కార్డు",
+          "hi": "आय प्रमाण पत्र या राइस कार्ड",
+          "en": "Income Certificate or Rice Card"
+        },
+        "required": true,
+        "note": {
+          "te": "వార్షిక ఆదాయం ₹2.5 లక్షల లోపు చూపాలి",
+          "hi": "₹2.5 लाख से कम आय दर्शाता हो",
+          "en": "Must show annual income ≤ ₹2,50,000"
+        },
+        "synonyms": ["income", "rice card", "ఆదాయ", "రైస్ కార్డు", "आय प्रमाण"]
+      },
+      {
+        "id": "aadhaar",
+        "name": {
+          "te": "విద్యార్థి & తల్లి ఆధార్ కార్డు",
+          "hi": "छात्र और माता का आधार कार्ड",
+          "en": "Student & Mother Aadhaar Card"
+        },
+        "required": true,
+        "note": {
+          "te": "eKYC కోసం తప్పనిసరి",
+          "hi": "eKYC के लिए अनिवार्य",
+          "en": "Required for Sachivalayam eKYC"
+        },
+        "synonyms": ["aadhaar", "aadhar", "ఆధార్", "आधार"]
+      },
+      {
+        "id": "mother_bank",
+        "name": {
+          "te": "బ్యాంక్ పాస్‌బుక్ (ఆధార్ లింక్ అయినది)",
+          "hi": "बैंक पासबुक (आधार लिंक)",
+          "en": "Aadhaar-Linked Bank Passbook"
+        },
+        "required": true,
+        "note": {
+          "te": "NPCI యాక్టివ్‌గా ఉండాలి",
+          "hi": "NPCI सक्रिय होना चाहिए",
+          "en": "Must have active NPCI Aadhaar seeding"
+        },
+        "synonyms": ["bank", "passbook", "బ్యాంక్", "పాస్బుక్", "बैंक"]
+      },
+      {
+        "id": "caste_cert_doc",
+        "name": {
+          "te": "కుల ధృవీకరణ పత్రం (SC/ST/BC/EBC/Minority)",
+          "hi": "जाति प्रमाण पत्र",
+          "en": "Caste / Community Certificate"
+        },
+        "required": true,
+        "note": {
+          "te": "మీసేవ / సచివాలయం నుండి జారీ చేసినది",
+          "hi": "मीसेवा/सचिवालयम द्वारा जारी",
+          "en": "Issued by MeeSeva / Sachivalayam"
+        },
+        "synonyms": ["caste", "కుల", "జాతి", "जाति"]
+      },
+      {
+        "id": "bonafide_study",
+        "name": {
+          "te": "కళాశాల అడ్మిషన్ / బోనఫైడ్ & SSC మార్కుల జాబితా",
+          "hi": "कॉलेज प्रवेश / बोनाफाइड और 10वीं अंकसूची",
+          "en": "College Admission / Bonafide & SSC Marks Memo"
+        },
+        "required": true,
+        "note": {
+          "te": "హాల్ టికెట్ మరియు అడ్మిషన్ రసీదు",
+          "hi": "हॉल टिकट और प्रवेश रसीद",
+          "en": "Hall ticket number & admission slip"
+        },
+        "synonyms": ["bonafide", "marks", "ssc", "కాలేజీ", "బోనఫైడ్", "మార్కులు"]
+      }
+    ],
+    "source": {
+      "department": "Social Welfare Department, Govt. of Andhra Pradesh",
+      "document": "AP Jnanabhumi Post-Matric Scholarship Guidelines (Reference)",
+      "link": "https://jnanabhumi.ap.gov.in",
+      "verificationStatus": "requires_official_confirmation",
+      "lastVerified": null,
+      "verificationNote": {
+        "te": "అధికారిక పోర్టల్ సూచన — తాజా మార్గదర్శకాలను jnanabhumi.ap.gov.in లో నిర్ధారించుకోండి.",
+        "hi": "आधिकारिक पोर्टल संदर्भ — नवीनतम दिशानिर्देश jnanabhumi.ap.gov.in पर जांचें।",
+        "en": "Official portal reference (not live-verified) — confirm current academic year eligibility on jnanabhumi.ap.gov.in."
+      }
+    },
+    "formFields": [
+      {
+        "id": "studentName",
+        "label": { "te": "విద్యార్థి పేరు", "hi": "छात्र का नाम", "en": "Student Full Name" },
+        "spokenPrompt": { "te": "విద్యార్థి పూర్తి పేరు చెప్పండి.", "hi": "छात्र का पूरा नाम बताइए।", "en": "Please say the student's full name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "motherName",
+        "label": { "te": "తల్లి పేరు (బ్యాంక్ ఖాతాదారు)", "hi": "माता का नाम (खाताधारक)", "en": "Mother's Name (Bank Account Holder)" },
+        "spokenPrompt": { "te": "తల్లి పూర్తి పేరు చెప్పండి.", "hi": "माता का पूरा नाम बताइए।", "en": "Please say the mother's full name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "course",
+        "label": { "te": "కోర్సు (B.Tech / Degree / Polytechnic)", "hi": "कोर्स (B.Tech / Degree / Polytechnic)", "en": "Course Name" },
+        "spokenPrompt": { "te": "విద్యార్థి ఏ కోర్సు చదువుతున్నారు?", "hi": "छात्र कौन सा कोर्स पढ़ रहे हैं?", "en": "Which course is the student studying?" },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "mobile",
+        "label": { "te": "మొబైల్ నంబర్", "hi": "मोबाइल नंबर", "en": "Mobile Number" },
+        "spokenPrompt": { "te": "పది అంకెల మొబైల్ నంబర్ చెప్పండి.", "hi": "दस अंकों का मोबाइल नंबर बताइए।", "en": "Please say your 10-digit mobile number." },
+        "type": "phone",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "district",
+        "label": { "te": "జిల్లా", "hi": "जिला", "en": "District" },
+        "spokenPrompt": { "te": "మీ జిల్లా పేరు చెప్పండి.", "hi": "अपने जिले का नाम बताइए।", "en": "Please say your district." },
+        "type": "district",
+        "required": true
+      },
+      {
+        "id": "annualIncome",
+        "label": { "te": "వార్షిక ఆదాయం (₹)", "hi": "वार्षिक आय (₹)", "en": "Annual Family Income (₹)" },
+        "spokenPrompt": { "te": "కుటుంబ వార్షిక ఆదాయం చెప్పండి.", "hi": "परिवार की वार्षिक आय बताइए।", "en": "Please say annual family income in rupees." },
+        "type": "number",
+        "required": true,
+        "readBackDigits": true
+      }
+    ]
+  },
+  {
+    "id": "caste_certificate",
+    "icon": "shield-check",
+    "name": {
+      "te": "కుల ధృవీకరణ పత్రం (Integrated Certificate)",
+      "hi": "जाति प्रमाण पत्र (इंटीग्रेटेड सर्टिफिकेट)",
+      "en": "Caste / Integrated Community Certificate"
+    },
+    "shortName": {
+      "te": "కుల పత్రం",
+      "hi": "जाति प्रमाण",
+      "en": "Caste Cert."
+    },
+    "summary": {
+      "te": "SC, ST, BC మరియు EBC వర్గాల విద్యార్థులు & పౌరులకు విద్యా ప్రవేశాలు, స్కాలర్‌షిప్‌లు, ఉద్యోగాల కోసం కుల ధృవీకరణ పత్రం.",
+      "hi": "SC, ST, BC और EBC नागरिकों व छात्रों के लिए प्रवेश, छात्रवृत्ति और नौकरी हेतु जाति प्रमाण पत्र।",
+      "en": "Integrated Community, Nativity, and Date of Birth certificate issued by the Revenue Department for education, scholarships, and reservations."
+    },
+    "spokenSummary": {
+      "te": "కుల ధృవీకరణ పత్రం గ్రామ సచివాలయం లేదా మీసేవ ద్వారా పొందవచ్చు. సాధారణ రుసుము నలభై ఐదు రూపాయలు, పదిహేను నుండి ముప్పై పని దినాలు పట్టవచ్చు.",
+      "hi": "जाति प्रमाण पत्र ग्राम सचिवालयम या मीसेवा से प्राप्त कर सकते हैं। सामान्य शुल्क लगभग पैंतालीस रुपये है और तीस कार्य दिवस लग सकते हैं।",
+      "en": "Caste Certificate can be applied at Grama Sachivalayam or MeeSeva. Typical fee is around 45 rupees and processing usually takes 15 to 30 working days."
+    },
+    "synonyms": [
+      "caste",
+      "caste certificate",
+      "community",
+      "integrated certificate",
+      "kulam",
+      "kula",
+      "kula patram",
+      "కుల",
+      "కులం",
+      "కుల ధృవీకరణ",
+      "కుల పత్రం",
+      "క్యాస్ట్",
+      "కాస్ట్ సర్టిఫికేట్",
+      "జాతి",
+      "जाति",
+      "जाति प्रमाण",
+      "sc certificate",
+      "bc certificate",
+      "st certificate"
+    ],
+    "relatedServiceIds": ["income_certificate", "vidya_deevena"],
+    "fee": {
+      "te": "సుమారు ₹45 (మీసేవ / సచివాలయం — కౌంటర్ వద్ద నిర్ధారించుకోండి)",
+      "hi": "लगभग ₹45 (मीसेवा / सचिवालयम — काउंटर पर पुष्टि करें)",
+      "en": "Typically ₹45 (MeeSeva / Sachivalayam — confirm current fee at counter)"
+    },
+    "timeline": {
+      "te": "సుమారు 15 నుండి 30 పని దినాలు",
+      "hi": "लगभग 15 से 30 कार्य दिवस",
+      "en": "Typically 15 to 30 working days"
+    },
+    "location": {
+      "te": "గ్రామ / వార్డు సచివాలయం లేదా మీసేవ కేంద్రం",
+      "hi": "ग्राम / वार्ड सचिवालयम या मीसेवा केंद्र",
+      "en": "Grama / Ward Sachivalayam or MeeSeva Centre"
+    },
+    "steps": [
+      {
+        "te": "మీ తల్లిదండ్రుల కుల ధృవీకరణ పత్రం లేదా పాఠశాల TC తో సచివాలయం / మీసేవకు వెళ్లండి.",
+        "hi": "माता-पिता के जाति प्रमाण पत्र या स्कूल टीसी के साथ सचिवालयम/मीसेवा जाएं।",
+        "en": "Visit Sachivalayam or MeeSeva with parent's community record or school Transfer Certificate."
+      },
+      {
+        "te": "ఇంటిగ్రేటెడ్ సర్టిఫికేట్ ఫారం నింపి రుసుము చెల్లించి రసీదు పొందండి.",
+        "hi": "इंटीग्रेटेड सर्टिफिकेट फॉर्म भरें और शुल्क जमा कर रसीद लें।",
+        "en": "Submit the Integrated Certificate form, pay the official fee, and save the transaction slip."
+      },
+      {
+        "te": "VRO మరియు RI విచారణ తర్వాత తహశీల్దార్ ఆమోదిస్తారు.",
+        "hi": "VRO और RI जांच के बाद तहसीलदार स्वीकृति देते हैं।",
+        "en": "VRO and Revenue Inspector verify records before Tahsildar digital approval."
+      }
+    ],
+    "rules": {
+      "ruleId": "AP-REV-CAS-03",
+      "description": {
+        "te": "ఆంధ్రప్రదేశ్ రాష్ట్రంలో గుర్తింపు పొందిన SC, ST, BC లేదా EBC వర్గానికి చెందిన నివాసితులు అర్హులు. కుల ధృవీకరణకు ఆదాయ పరిమితి లేదు.",
+        "hi": "आंध्र प्रदेश की मान्यता प्राप्त SC, ST, BC या EBC श्रेणी के निवासी पात्र हैं। इसके लिए आय सीमा नहीं है।",
+        "en": "Residents belonging to notified SC, ST, BC, or EBC communities in Andhra Pradesh are eligible. There is no income ceiling for obtaining a Caste Certificate."
+      },
+      "requiresApDistrict": true,
+      "specialNotes": {
+        "te": "జారీ చేసిన తర్వాత ఇంటిగ్రేటెడ్ సర్టిఫికేట్ సాధారణంగా శాశ్వతంగా చెల్లుబాటు అవుతుంది.",
+        "hi": "जारी होने के बाद इंटीग्रेटेड प्रमाण पत्र सामान्यतः स्थायी रूप से मान्य होता है।",
+        "en": "Once issued, the Integrated Community Certificate is generally permanently valid."
+      }
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": { "te": "దరఖాస్తుదారు ఆధార్ కార్డు", "hi": "आवेदक का आधार कार्ड", "en": "Applicant Aadhaar Card" },
+        "required": true,
+        "note": { "te": "ఒరిజినల్ + జిరాక్స్", "hi": "मूल + फोटोकॉपी", "en": "Original + photocopy" },
+        "synonyms": ["aadhaar", "aadhar", "ఆధార్", "आधार"]
+      },
+      {
+        "id": "parent_caste_or_tc",
+        "name": { "te": "తండ్రి/తల్లి కుల పత్రం లేదా పాఠశాల TC", "hi": "माता-पिता का जाति प्रमाण या स्कूल टीसी", "en": "Parent Caste Certificate or School TC / Study Cert." },
+        "required": true,
+        "note": { "te": "కులం పేర్కొన్న విద్యా రికార్డు", "hi": "जाति उल्लेखित शैक्षिक रिकॉर्ड", "en": "Record clearly mentioning community" },
+        "synonyms": ["tc", "transfer", "parent caste", "టీసీ", "కుల పత్రం", "टीसी"]
+      },
+      {
+        "id": "rice_card",
+        "name": { "te": "రేషన్ కార్డు / నివాస ధృవీకరణ", "hi": "राशन कार्ड / निवास प्रमाण", "en": "Rice Card / Address Proof" },
+        "required": true,
+        "note": { "te": "ఆంధ్రప్రదేశ్ చిరునామా రుజువు", "hi": "आंध्र प्रदेश पता प्रमाण", "en": "AP residential address proof" },
+        "synonyms": ["ration", "rice card", "రేషన్", "రైస్", "राशन"]
+      },
+      {
+        "id": "passport_photo",
+        "name": { "te": "పాస్‌పోర్ట్ సైజు ఫోటో", "hi": "पासपोर्ट साइज फोटो", "en": "Passport Size Photograph" },
+        "required": true,
+        "note": { "te": "తాజా ఫోటో", "hi": "ताजा फोटो", "en": "Recent colour photo" },
+        "synonyms": ["photo", "ఫోటో", "फोटो"]
+      }
+    ],
+    "source": {
+      "department": "Revenue Department, Govt. of Andhra Pradesh",
+      "document": "AP Community Certificate Issuance Rules (Reference)",
+      "link": "https://ap.meeseva.gov.in",
+      "verificationStatus": "requires_official_confirmation",
+      "lastVerified": null,
+      "verificationNote": {
+        "te": "అధికారిక పోర్టల్ సూచన — తాజా వివరాలను ap.meeseva.gov.in లో నిర్ధారించుకోండి.",
+        "hi": "आधिकारिक पोर्टल संदर्भ — नवीनतम जानकारी ap.meeseva.gov.in पर जांचें।",
+        "en": "Official portal reference (not live-verified) — confirm latest rules and fees on ap.meeseva.gov.in."
+      }
+    },
+    "formFields": [
+      {
+        "id": "applicantName",
+        "label": { "te": "దరఖాస్తుదారు పేరు", "hi": "आवेदक का नाम", "en": "Applicant Full Name" },
+        "spokenPrompt": { "te": "దరఖాస్తుదారు పూర్తి పేరు చెప్పండి.", "hi": "आवेदक का पूरा नाम बताइए।", "en": "Please say the applicant's full name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "parentName",
+        "label": { "te": "తండ్రి పేరు", "hi": "पिता का नाम", "en": "Father's Name" },
+        "spokenPrompt": { "te": "తండ్రి పేరు చెప్పండి.", "hi": "पिता का नाम बताइए।", "en": "Please say the father's name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "community",
+        "label": { "te": "వర్గం (SC / ST / BC-A/B/C/D/E)", "hi": "श्रेणी (SC / ST / BC)", "en": "Community Category" },
+        "spokenPrompt": { "te": "మీ వర్గం చెప్పండి, ఉదాహరణకు BC-B లేదా SC.", "hi": "अपनी श्रेणी बताइए, जैसे BC या SC।", "en": "Please say your community category." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "mobile",
+        "label": { "te": "మొబైల్ నంబర్", "hi": "मोबाइल नंबर", "en": "Mobile Number" },
+        "spokenPrompt": { "te": "పది అంకెల మొబైల్ నంబర్ చెప్పండి.", "hi": "दस अंकों का मोबाइल नंबर बताइए।", "en": "Please say your 10-digit mobile number." },
+        "type": "phone",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "district",
+        "label": { "te": "జిల్లా", "hi": "जिला", "en": "District" },
+        "spokenPrompt": { "te": "మీ జిల్లా పేరు చెప్పండి.", "hi": "अपने जिले का नाम बताइए।", "en": "Please say your district." },
+        "type": "district",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "ration_card",
+    "icon": "shopping-basket",
+    "name": {
+      "te": "కొత్త రైస్ కార్డు / రేషన్ కార్డు",
+      "hi": "नया राइस कार्ड / राशन कार्ड",
+      "en": "New Rice Card / Ration Card"
+    },
+    "shortName": {
+      "te": "రేషన్ కార్డు",
+      "hi": "राशन कार्ड",
+      "en": "Ration Card"
+    },
+    "summary": {
+      "te": "సబ్సిడీ బియ్యం మరియు ప్రభుత్వ సంక్షేమ పథకాల అర్హత కోసం పౌర సరఫరాల శాఖ జారీ చేసే కుటుంబ రైస్ కార్డు.",
+      "hi": "सब्सिडी वाले चावल और कल्याणकारी योजनाओं की पात्रता के लिए नागरिक आपूर्ति विभाग का राइस कार्ड।",
+      "en": "AP Civil Supplies Rice Card enabling subsidized monthly food grains and eligibility across state welfare schemes."
+    },
+    "spokenSummary": {
+      "te": "రైస్ కార్డు ద్వారా ప్రతి నెల సబ్సిడీ బియ్యం మరియు సంక్షేమ పథకాల అర్హత లభిస్తుంది. గ్రామీణ ఆదాయం నెలకు పది వేల లోపు, పట్టణ ఆదాయం పన్నెండు వేల లోపు ఉండాలి. దరఖాస్తు సాధారణంగా ఉచితం.",
+      "hi": "राइस कार्ड से हर महीने सस्ता अनाज और कल्याण योजनाओं का लाभ मिलता है। ग्रामीण मासिक आय दस हजार से कम और शहरी आय बारह हजार से कम होनी चाहिए।",
+      "en": "Rice Card provides monthly subsidized rice and welfare access. Typical family income limit is ₹1,20,000/year in rural areas and ₹1,44,000/year in urban areas. Application at Sachivalayam is typically free."
+    },
+    "synonyms": [
+      "ration",
+      "ration card",
+      "rice card",
+      "biyyam",
+      "biyyam card",
+      "white card",
+      "రేషన్",
+      "రేషన్ కార్డు",
+      "రైస్ కార్డు",
+      "బియ్యం కార్డు",
+      "తెల్ల కార్డు",
+      "राशन",
+      "राशन कार्ड",
+      "राइस कार्ड",
+      "food card",
+      "pds"
+    ],
+    "relatedServiceIds": ["aarogyasri", "income_certificate"],
+    "fee": {
+      "te": "ఉచితం (₹0 — గ్రామ/వార్డు సచివాలయం)",
+      "hi": "निःशुल्क (₹0 — ग्राम/वार्ड सचिवालयम)",
+      "en": "Typically Free (₹0 — Grama/Ward Sachivalayam — confirm at counter)"
+    },
+    "timeline": {
+      "te": "సుమారు 21 పని దినాలు",
+      "hi": "लगभग 21 कार्य दिवस",
+      "en": "Typically 21 working days"
+    },
+    "location": {
+      "te": "గ్రామ / వార్డు సచివాలయం (పౌర సరఫరాల డెస్క్)",
+      "hi": "ग्राम / वार्ड सचिवालयम (नागरिक आपूर्ति डेस्क)",
+      "en": "Grama / Ward Sachivalayam (Civil Supplies Desk)"
+    },
+    "steps": [
+      {
+        "te": "కుటుంబ సభ్యులందరి ఆధార్ కార్డులతో గ్రామ/వార్డు సచివాలయానికి వెళ్లండి.",
+        "hi": "परिवार के सभी सदस्यों के आधार कार्ड के साथ ग्राम/वार्ड सचिवालयम जाएं।",
+        "en": "Visit your Grama/Ward Sachivalayam with Aadhaar cards of all family members."
+      },
+      {
+        "te": "రైస్ కార్డు దరఖాస్తు సమర్పించి ఆధార్ eKYC వేలిముద్ర ఇవ్వండి.",
+        "hi": "राइस कार्ड आवेदन जमा करें और बायोमेट्रिक eKYC पूरा करें।",
+        "en": "Submit the Rice Card request and complete biometric eKYC for the household head."
+      },
+      {
+        "te": "VRO క్షేత్ర స్థాయి విచారణ తర్వాత తహశీల్దార్ ఆమోదిస్తారు.",
+        "hi": "VRO क्षेत्र सत्यापन के बाद तहसीलदार स्वीकृत करते हैं।",
+        "en": "After VRO household verification, the Tahsildar approves the card."
+      }
+    ],
+    "rules": {
+      "ruleId": "AP-CS-RICE-04",
+      "description": {
+        "te": "వార్షిక కుటుంబ ఆదాయం గ్రామీణ ప్రాంతాల్లో ₹1,20,000 లోపు, పట్టణ ప్రాంతాల్లో ₹1,44,000 లోపు ఉండాలి. విద్యుత్ వినియోగం నెలకు 300 యూనిట్ల లోపు మరియు 4 చక్రాల వాహనం ఉండకూడదు.",
+        "hi": "वार्षिक आय ग्रामीण क्षेत्रों में ₹1,20,000 और शहरी क्षेत्रों में ₹1,44,000 से कम होनी चाहिए। मासिक बिजली खपत 300 यूनिट से कम होनी चाहिए।",
+        "en": "Annual family income typically must be ≤ ₹1,20,000 (rural) or ≤ ₹1,44,000 (urban), electricity usage under 300 units/month, and no private 4-wheeler."
+      },
+      "maxAnnualIncome": 144000,
+      "requiresApDistrict": true,
+      "specialNotes": {
+        "te": "కొత్తగా పెళ్లయిన జంటలు వివాహ ధృవీకరణ పత్రంతో రైస్ కార్డు విభజన (Splitting) కోసం కూడా దరఖాస్తు చేసుకోవచ్చు.",
+        "hi": "नवविवाहित जोड़े विवाह प्रमाण पत्र के साथ कार्ड विभाजन के लिए आवेदन कर सकते हैं।",
+        "en": "Newly married couples can apply for Rice Card splitting with a marriage proof."
+      }
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": { "te": "కుటుంబ సభ్యులందరి ఆధార్ కార్డులు", "hi": "सभी पारिवारिक सदस्यों के आधार कार्ड", "en": "Aadhaar Cards of All Family Members" },
+        "required": true,
+        "note": { "te": "మొబైల్ నంబర్ లింక్ అయి ఉండాలి", "hi": "मोबाइल नंबर लिंक होना चाहिए", "en": "Mobile-linked Aadhaar preferred" },
+        "synonyms": ["aadhaar", "aadhar", "ఆధార్", "आधार"]
+      },
+      {
+        "id": "address_bill",
+        "name": { "te": "కరెంట్ బిల్లు / నివాస ధృవీకరణ", "hi": "बिजली बिल / निवास प्रमाण", "en": "Electricity Bill / Residence Proof" },
+        "required": true,
+        "note": { "te": "300 యూనిట్ల లోపు వినియోగం చూపే బిల్లు", "hi": "300 यूनिट से कम खपत वाला बिल", "en": "Recent electricity bill (<300 units/mo)" },
+        "synonyms": ["current bill", "electricity", "కరెంట్ బిల్లు", "बिजली बिल"]
+      },
+      {
+        "id": "marriage_cert",
+        "name": { "te": "వివాహ ధృవీకరణ / శుభలేఖ (కొత్త జంటలకు)", "hi": "विवाह प्रमाण पत्र (नवविवाहितों के लिए)", "en": "Marriage Certificate (for new family/splitting)" },
+        "required": false,
+        "note": { "te": "కార్డు విభజనకు అవసరం", "hi": "कार्ड विभाजन हेतु", "en": "Required only for splitting an existing card" },
+        "synonyms": ["marriage", "వివాహ", "పెళ్లి", "विवाह"]
+      }
+    ],
+    "source": {
+      "department": "Consumer Affairs, Food & Civil Supplies Dept., AP",
+      "document": "AP Civil Supplies Rice Card Eligibility Guidelines (Reference)",
+      "link": "https://epds1.ap.gov.in",
+      "verificationStatus": "requires_official_confirmation",
+      "lastVerified": null,
+      "verificationNote": {
+        "te": "అధికారిక పోర్టల్ సూచన — తాజా అర్హత నిబంధనలను epds1.ap.gov.in లో నిర్ధారించుకోండి.",
+        "hi": "आधिकारिक पोर्टल संदर्भ — नवीनतम पात्रता नियम epds1.ap.gov.in पर जांचें।",
+        "en": "Official portal reference (not live-verified) — confirm latest rural/urban thresholds on epds1.ap.gov.in."
+      }
+    },
+    "formFields": [
+      {
+        "id": "headName",
+        "label": { "te": "కుటుంబ పెద్ద (మహిళ) పేరు", "hi": "परिवार की मुखिया का नाम", "en": "Head of Family (Woman) Name" },
+        "spokenPrompt": { "te": "కుటుంబ పెద్ద పేరు చెప్పండి.", "hi": "परिवार की मुखिया का नाम बताइए।", "en": "Please say the head of family's full name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "memberCount",
+        "label": { "te": "కుటుంబ సభ్యుల సంఖ్య", "hi": "परिवार के सदस्यों की संख्या", "en": "Total Family Members" },
+        "spokenPrompt": { "te": "మీ కుటుంబంలో మొత్తం ఎంతమంది సభ్యులు ఉన్నారు?", "hi": "आपके परिवार में कुल कितने सदस्य हैं?", "en": "How many total members are in your family?" },
+        "type": "number",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "mobile",
+        "label": { "te": "మొబైల్ నంబర్", "hi": "मोबाइल नंबर", "en": "Mobile Number" },
+        "spokenPrompt": { "te": "మీ పది అంకెల మొబైల్ నంబర్ చెప్పండి.", "hi": "अपना दस अंकों का मोबाइल नंबर बताइए।", "en": "Please say your 10-digit mobile number." },
+        "type": "phone",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "district",
+        "label": { "te": "జిల్లా", "hi": "जिला", "en": "District" },
+        "spokenPrompt": { "te": "మీ జిల్లా పేరు చెప్పండి.", "hi": "अपने जिले का नाम बताइए।", "en": "Please say your district." },
+        "type": "district",
+        "required": true
+      },
+      {
+        "id": "annualIncome",
+        "label": { "te": "వార్షిక కుటుంబ ఆదాయం (₹)", "hi": "वार्षिक पारिवारिक आय (₹)", "en": "Annual Family Income (₹)" },
+        "spokenPrompt": { "te": "కుటుంబ వార్షిక ఆదాయం చెప్పండి.", "hi": "परिवार की वार्षिक आय बताइए।", "en": "Please say your annual family income." },
+        "type": "number",
+        "required": true,
+        "readBackDigits": true
+      }
+    ]
+  },
+  {
+    "id": "aarogyasri",
+    "icon": "heart-pulse",
+    "name": {
+      "te": "ఆరోగ్యశ్రీ / ఎన్టీఆర్ వైద్య సేవ హెల్త్ కార్డు",
+      "hi": "आरोग्यश्री / एनटीआर वैद्य सेवा स्वास्थ्य कार्ड",
+      "en": "Aarogyasri / Dr. NTR Vaidya Seva Health Card"
+    },
+    "shortName": {
+      "te": "ఆరోగ్యశ్రీ",
+      "hi": "आरोग्यश्री",
+      "en": "Aarogyasri"
+    },
+    "summary": {
+      "te": "నెట్‌వర్క్ ఆసుపత్రుల్లో ₹25 లక్షల వరకు ఉచిత వైద్య చికిత్స మరియు శస్త్రచికిత్స అందించే రాష్ట్ర ఆరోగ్య బీమా పథకం.",
+      "hi": "नेटवर्क अस्पतालों में ₹25 लाख तक निःशुल्क चिकित्सा उपचार और सर्जरी प्रदान करने वाली राज्य स्वास्थ्य योजना।",
+      "en": "State cashless healthcare coverage (reference cap up to ₹25 lakh/year) across empanelled AP hospitals for listed medical procedures."
+    },
+    "spokenSummary": {
+      "te": "ఆరోగ్యశ్రీ లేదా ఎన్టీఆర్ వైద్య సేవ ద్వారా నెట్‌వర్క్ ఆసుపత్రుల్లో ఇరవై ఐదు లక్షల రూపాయల వరకు ఉచిత వైద్యం అందుతుంది. వార్షిక ఆదాయం ఐదు లక్షల లోపు ఉన్న కుటుంబాలు అర్హులు. దరఖాస్తు ఉచితం.",
+      "hi": "आरोग्यश्री के तहत नेटवर्क अस्पतालों में पच्चीस लाख रुपये तक मुफ्त इलाज मिलता है। पाँच लाख रुपये से कम वार्षिक आय वाले परिवार पात्र हैं।",
+      "en": "Aarogyasri / Dr. NTR Vaidya Seva provides cashless treatment up to 25 lakh rupees at empanelled hospitals for AP families earning up to 5 lakh rupees per year. Enrolment is free."
+    },
+    "synonyms": [
+      "aarogyasri",
+      "arogyasri",
+      "health card",
+      "hospital",
+      "medical",
+      "surgery",
+      "ఆరోగ్యశ్రీ",
+      "ఆరోగ్య",
+      "ఆసుపత్రి",
+      "హాస్పిటల్",
+      "వైద్యం",
+      "హెల్త్ కార్డు",
+      "आरोग्यश्री",
+      "अस्पताल",
+      "इलाज",
+      "स्वास्थ्य कार्ड",
+      "ntr vaidya seva",
+      "vaidya seva"
+    ],
+    "relatedServiceIds": ["ration_card", "income_certificate"],
+    "fee": {
+      "te": "ఉచితం (₹0 — సచివాలయం / ఆరోగ్య మిత్ర)",
+      "hi": "निःशुल्क (₹0 — सचिवालयम / आरोग्य मित्र)",
+      "en": "Free (₹0 — Sachivalayam / Aarogya Mithra Desk)"
+    },
+    "timeline": {
+      "te": "eKYC తర్వాత సుమారు 7 నుండి 15 రోజులు (అత్యవసర వైద్యం ఆసుపత్రిలో తక్షణ ప్రీ-ఆథరైజేషన్)",
+      "hi": "eKYC के लगभग 7 से 15 दिन (आपातकालीन इलाज तुरंत)",
+      "en": "Typically 7–15 days for smart card (immediate hospital pre-auth in emergencies)"
+    },
+    "location": {
+      "te": "గ్రామ/వార్డు సచివాలయం లేదా నెట్‌వర్క్ ఆసుపత్రి ఆరోగ్య మిత్ర కౌంటర్",
+      "hi": "ग्राम/वार्ड सचिवालयम या नेटवर्क अस्पताल का आरोग्य मित्र काउंटर",
+      "en": "Grama/Ward Sachivalayam or Hospital Aarogya Mithra Helpdesk"
+    },
+    "steps": [
+      {
+        "te": "మీ రైస్ కార్డు లేదా ఆదాయ పత్రం మరియు ఆధార్ కార్డుతో సచివాలయం వెళ్లండి.",
+        "hi": "अपने राइस कार्ड या आय प्रमाण और आधार कार्ड के साथ सचिवालयम जाएं।",
+        "en": "Visit Sachivalayam with your Rice Card (or Income Certificate) and family Aadhaar cards."
+      },
+      {
+        "te": "డిజిటల్ అసిస్టెంట్ వద్ద హెల్త్ కార్డు eKYC పూర్తి చేయండి.",
+        "hi": "डिजिटल असिस्टेंट के पास स्वास्थ्य कार्ड eKYC पूरा करें।",
+        "en": "Complete family eKYC with the Digital Assistant."
+      },
+      {
+        "te": "చికిత్స కోసం ఆసుపత్రిలో ఉన్న ఆరోగ్య మిత్ర డెస్క్ వద్ద కార్డు చూపించండి (హెల్ప్‌లైన్: 104).",
+        "hi": "इलाज के लिए अस्पताल में आरोग्य मित्र डेस्क पर कार्ड दिखाएं (हेल्पलाइन: 104)।",
+        "en": "Present your card or Aadhaar at the hospital Aarogya Mithra desk for cashless pre-authorization (Helpline: 104)."
+      }
+    ],
+    "rules": {
+      "ruleId": "AP-HFW-ASR-05",
+      "description": {
+        "te": "వార్షిక కుటుంబ ఆదాయం ₹5,00,000 లోపు ఉన్న ఆంధ్రప్రదేశ్ కుటుంబాలు (లేదా రైస్ కార్డు ఉన్నవారు) అర్హులు.",
+        "hi": "₹5,00,000 से कम वार्षिक आय वाले आंध्र प्रदेश के परिवार (या राइस कार्ड धारक) पात्र हैं।",
+        "en": "Andhra Pradesh households with annual family income up to ₹5,00,000 (or holding a valid AP Rice Card) are generally eligible."
+      },
+      "maxAnnualIncome": 500000,
+      "requiresApDistrict": true,
+      "specialNotes": {
+        "te": "24/7 వైద్య సహాయం కోసం ఉచిత నంబర్ 104 కు కాల్ చేయండి.",
+        "hi": "24/7 सहायता के लिए निःशुल्क नंबर 104 पर कॉल करें।",
+        "en": "Call toll-free helpline 104 anytime for hospital empanelment or cashless treatment guidance."
+      }
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": { "te": "కుటుంబ సభ్యుల ఆధార్ కార్డు", "hi": "परिवार के सदस्यों का आधार कार्ड", "en": "Family Aadhaar Cards" },
+        "required": true,
+        "note": { "te": "బయోమెట్రిక్ eKYC కోసం", "hi": "बायोमेट्रिक eKYC के लिए", "en": "For biometric verification" },
+        "synonyms": ["aadhaar", "aadhar", "ఆధార్", "आधार"]
+      },
+      {
+        "id": "rice_card",
+        "name": { "te": "రైస్ కార్డు లేదా ఆదాయ ధృవీకరణ పత్రం", "hi": "राइस कार्ड या आय प्रमाण पत्र", "en": "Rice Card or Income Certificate (≤ ₹5L)" },
+        "required": true,
+        "note": { "te": "ఆదాయ అర్హత నిర్ధారణకు", "hi": "आय पात्रता जांच हेतु", "en": "To verify ₹5 lakh income eligibility" },
+        "synonyms": ["ration", "rice card", "income", "రేషన్", "ఆదాయం", "राशन"]
+      },
+      {
+        "id": "medical_reports",
+        "name": { "te": "వైద్య పరీక్ష రిపోర్టులు (ఆసుపత్రి చికిత్సకు)", "hi": "मेडिकल जांच रिपोर्ट (उपचार के लिए)", "en": "Medical Reports / Prescription (if visiting hospital)" },
+        "required": false,
+        "note": { "te": "ఆరోగ్య మిత్ర ప్రీ-ఆథరైజేషన్ కోసం", "hi": "प्री-ऑथराइजेशन के लिए", "en": "Helps speed up hospital pre-authorization" },
+        "synonyms": ["report", "medical", "prescription", "రిపోర్టు", "మందుల చీటీ", "रिपोर्ट"]
+      }
+    ],
+    "source": {
+      "department": "Health, Medical & Family Welfare Dept. (Dr. NTR Vaidya Seva / Aarogyasri Trust)",
+      "document": "AP State Health Care Trust Coverage Guidelines (Reference)",
+      "link": "https://ysraarogyasri.ap.gov.in",
+      "verificationStatus": "requires_official_confirmation",
+      "lastVerified": null,
+      "verificationNote": {
+        "te": "అధికారిక పోర్టల్ సూచన — నెట్‌వర్క్ ఆసుపత్రులు మరియు చికిత్సల జాబితాను పోర్టల్ లేదా 104 ద్వారా నిర్ధారించుకోండి.",
+        "hi": "आधिकारिक पोर्टल संदर्भ — नेटवर्क अस्पतालों की सूची पोर्टल या 104 पर जांचें।",
+        "en": "Official portal reference (not live-verified) — confirm empanelled hospitals & procedures via portal or helpline 104."
+      }
+    },
+    "formFields": [
+      {
+        "id": "patientName",
+        "label": { "te": "కుటుంబ పెద్ద / రోగి పేరు", "hi": "मुखिया / मरीज का नाम", "en": "Family Head / Patient Name" },
+        "spokenPrompt": { "te": "కుటుంబ పెద్ద లేదా రోగి పూర్తి పేరు చెప్పండి.", "hi": "मुखिया या मरीज का पूरा नाम बताइए।", "en": "Please say the family head or patient's name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "mobile",
+        "label": { "te": "మొబైల్ నంబర్", "hi": "मोबाइल नंबर", "en": "Mobile Number" },
+        "spokenPrompt": { "te": "మీ పది అంకెల మొబైల్ నంబర్ చెప్పండి.", "hi": "अपना दस अंकों का मोबाइल नंबर बताइए।", "en": "Please say your 10-digit mobile number." },
+        "type": "phone",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "district",
+        "label": { "te": "జిల్లా", "hi": "जिला", "en": "District" },
+        "spokenPrompt": { "te": "మీ జిల్లా పేరు చెప్పండి.", "hi": "अपने जिले का नाम बताइए।", "en": "Please say your district." },
+        "type": "district",
+        "required": true
+      },
+      {
+        "id": "annualIncome",
+        "label": { "te": "వార్షిక కుటుంబ ఆదాయం (₹)", "hi": "वार्षिक पारिवारिक आय (₹)", "en": "Annual Family Income (₹)" },
+        "spokenPrompt": { "te": "కుటుంబ వార్షిక ఆదాయం చెప్పండి.", "hi": "परिवार की वार्षिक आय बताइए।", "en": "Please say your annual family income." },
+        "type": "number",
+        "required": true,
+        "readBackDigits": true
+      }
+    ]
+  },
+  {
+    "id": "pension",
+    "icon": "wallet",
+    "name": {
+      "te": "సామాజిక భద్రతా పెన్షన్ (వృద్ధాప్య / వితంతు / దివ్యాంగ)",
+      "hi": "सामाजिक सुरक्षा पेंशन (वृद्धावस्था / विधवा / दिव्यांग)",
+      "en": "Social Security Pension (Old Age / Widow / Disability)"
+    },
+    "shortName": {
+      "te": "పెన్షన్",
+      "hi": "पेंशन",
+      "en": "Pension"
+    },
+    "summary": {
+      "te": "అర్హులైన వృద్ధులు (60+), వితంతువులు, దివ్యాంగులు మరియు ఒంటరి మహిళలకు ప్రతి నెల 1వ తేదీన అందించే నెలవారీ ఆర్థిక సహాయం.",
+      "hi": "पात्र वरिष्ठ नागरिकों (60+), विधवाओं, दिव्यांगों और एकल महिलाओं को हर महीने की 1 तारीख को मासिक आर्थिक सहायता।",
+      "en": "Monthly social security pension (reference amounts: ₹4,000 old age/widow, ₹6,000 disability) for eligible AP citizens."
+    },
+    "spokenSummary": {
+      "te": "సామాజిక భద్రతా పెన్షన్ ద్వారా అర్హులైన వృద్ధులకు, వితంతువులకు నెలకు నాలుగు వేలు, దివ్యాంగులకు ఆరు వేల రూపాయలు అందిస్తారు. వృద్ధాప్య పెన్షన్‌కు కనీస వయసు అరవై ఏళ్లు మరియు గ్రామీణ ఆదాయం నెలకు పది వేల లోపు ఉండాలి. దరఖాస్తు ఉచితం.",
+      "hi": "सामाजिक सुरक्षा पेंशन में पात्र वरिष्ठ नागरिकों (60 वर्ष या अधिक) और विधवाओं को चार हजार रुपये और दिव्यांग नागरिकों को छह हजार रुपये प्रति माह मिलते हैं। आवेदन निःशुल्क है।",
+      "en": "Social Security Pension offers monthly assistance for eligible senior citizens aged 60 and above, widows, and persons with disabilities. Application at Sachivalayam is free."
+    },
+    "synonyms": [
+      "pension",
+      "old age pension",
+      "widow pension",
+      "disability pension",
+      "vruddha",
+      "musali",
+      "pinchani",
+      "పెన్షన్",
+      "పింఛను",
+      "పింఛన్",
+      "వృద్ధాప్య",
+      "ముసలి పెన్షన్",
+      "వితంతు",
+      "దివ్యాంగ",
+      "పించిని",
+      "पेंशन",
+      "वृद्धावस्था",
+      "विधवा",
+      "विकलांग",
+      "ntr bharosa",
+      "pension kanuka"
+    ],
+    "relatedServiceIds": ["ration_card", "income_certificate"],
+    "fee": {
+      "te": "ఉచితం (₹0 — గ్రామ/వార్డు సచివాలయం)",
+      "hi": "निःशुल्क (₹0 — ग्राम/वार्ड सचिवालयम)",
+      "en": "Free (₹0 — Grama/Ward Sachivalayam)"
+    },
+    "timeline": {
+      "te": "సుమారు 21 పని దినాలు (ఆమోదం తర్వాత నెల 1న పంపిణీ)",
+      "hi": "लगभग 21 कार्य दिवस (स्वीकृति के बाद महीने की 1 तारीख को वितरण)",
+      "en": "Typically 21 working days (disbursed on 1st of month once sanctioned)"
+    },
+    "location": {
+      "te": "గ్రామ / వార్డు సచివాలయం (వెల్ఫేర్ & ఎడ్యుకేషన్ అసిస్టెంట్)",
+      "hi": "ग्राम / वार्ड सचिवालयम (कल्याण सहायक)",
+      "en": "Grama / Ward Sachivalayam (Welfare & Education Assistant)"
+    },
+    "steps": [
+      {
+        "te": "ఆధార్, రైస్ కార్డు మరియు వయసు/వైద్య ధృవీకరణ పత్రంతో సచివాలయం వెళ్లండి.",
+        "hi": "आधार, राइस कार्ड और आयु/चिकित्सा प्रमाण पत्र के साथ सचिवालयम जाएं।",
+        "en": "Visit your Grama/Ward Sachivalayam with Aadhaar, Rice Card, and age/widow/SADAREM certificate."
+      },
+      {
+        "te": "వెల్ఫేర్ అసిస్టెంట్ వద్ద ఆన్‌లైన్ పెన్షన్ దరఖాస్తు నమోదు చేసి రసీదు తీసుకోండి.",
+        "hi": "कल्याण सहायक के पास ऑनलाइन पेंशन आवेदन दर्ज करें और रसीद लें।",
+        "en": "Register the pension application with the Welfare Assistant and collect the receipt."
+      },
+      {
+        "te": "MPDO / మున్సిపల్ కమిషనర్ ఆమోదం తర్వాత ప్రతి నెల 1వ తేదీన పెన్షన్ అందుకుంటారు.",
+        "hi": "MPDO / नगर आयुक्त की स्वीकृति के बाद हर महीने की 1 तारीख को पेंशन मिलती है।",
+        "en": "After MPDO / Municipal Commissioner sanction, receive monthly pension on the 1st."
+      }
+    ],
+    "rules": {
+      "ruleId": "AP-SERP-PEN-06",
+      "description": {
+        "te": "కుటుంబ వార్షిక ఆదాయం గ్రామీణంలో ₹1,20,000 లోపు, పట్టణంలో ₹1,44,000 లోపు ఉండాలి. వృద్ధాప్య పెన్షన్‌కు కనీస వయసు 60 ఏళ్లు (ST వర్గానికి 50 ఏళ్లు). వితంతు / దివ్యాంగ (SADAREM ≥40%) వారికి ప్రత్యేక నిబంధనలు ఉంటాయి.",
+        "hi": "वार्षिक पारिवारिक आय ग्रामीण में ₹1,20,000 और शहरी में ₹1,44,000 से कम होनी चाहिए। वृद्धावस्था पेंशन के लिए न्यूनतम आयु 60 वर्ष (ST हेतु 50 वर्ष) होनी चाहिए।",
+        "en": "Annual family income must be ≤ ₹1,20,000 (rural) or ≤ ₹1,44,000 (urban). Standard Old Age Pension requires age ≥ 60 (50 for ST); widow and SADAREM disability (≥40%) categories require category-specific proofs."
+      },
+      "maxAnnualIncome": 144000,
+      "minAge": 60,
+      "requiresApDistrict": true,
+      "specialNotes": {
+        "te": "దివ్యాంగుల పెన్షన్ కోసం SADAREM సర్టిఫికేట్, వితంతు పెన్షన్ కోసం భర్త మరణ ధృవీకరణ పత్రం జతచేయాలి.",
+        "hi": "दिव्यांग पेंशन के लिए SADAREM प्रमाण पत्र और विधवा पेंशन के लिए मृत्यु प्रमाण पत्र आवश्यक है।",
+        "en": "Attach SADAREM certificate for disability pension or spouse death certificate for widow pension."
+      }
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": { "te": "దరఖాస్తుదారు ఆధార్ కార్డు (వయసు రుజువుతో)", "hi": "आवेदक का आधार कार्ड (आयु प्रमाण सहित)", "en": "Applicant Aadhaar Card (with Date of Birth)" },
+        "required": true,
+        "note": { "te": "వయసు & బయోమెట్రిక్ కోసం", "hi": "आयु और बायोमेट्रिक के लिए", "en": "For age verification & biometric delivery" },
+        "synonyms": ["aadhaar", "aadhar", "ఆధార్", "आधार"]
+      },
+      {
+        "id": "rice_card",
+        "name": { "te": "రైస్ కార్డు / రేషన్ కార్డు", "hi": "राइस कार्ड / राशन कार्ड", "en": "Rice Card / BPL Proof" },
+        "required": true,
+        "note": { "te": "కుటుంబ ఆదాయ అర్హత కోసం", "hi": "आय पात्रता के लिए", "en": "Confirms BPL household status" },
+        "synonyms": ["ration", "rice card", "రేషన్", "రైస్", "राशन"]
+      },
+      {
+        "id": "category_proof",
+        "name": { "te": "SADAREM / మరణ ధృవీకరణ పత్రం (వితంతు/దివ్యాంగులకు)", "hi": "SADAREM / मृत्यु प्रमाण पत्र (विधवा/दिव्यांग हेतु)", "en": "SADAREM / Death Certificate (if Widow or Disability)" },
+        "required": false,
+        "note": { "te": "వృద్ధాప్య పెన్షన్‌కు అవసరం లేదు", "hi": "वृद्धावस्था पेंशन के लिए आवश्यक नहीं", "en": "Not required for standard Old Age Pension" },
+        "synonyms": ["sadarem", "death", "disability", "సదరం", "మరణ", "विकलांग"]
+      },
+      {
+        "id": "passport_photo",
+        "name": { "te": "పాస్‌పోర్ట్ సైజు ఫోటో (2)", "hi": "पासपोर्ट साइज फोटो (2)", "en": "Passport Size Photos (2)" },
+        "required": true,
+        "note": { "te": "దరఖాస్తుపై అతికించడానికి", "hi": "आवेदन फॉर्म के लिए", "en": "For pension application record" },
+        "synonyms": ["photo", "ఫోటో", "फोटो"]
+      }
+    ],
+    "source": {
+      "department": "SERP / Panchayat Raj & Rural Development Dept., AP",
+      "document": "NTR Bharosa / AP Social Security Pension Guidelines (Reference)",
+      "link": "https://sspensions.ap.gov.in",
+      "verificationStatus": "requires_official_confirmation",
+      "lastVerified": null,
+      "verificationNote": {
+        "te": "అధికారిక పోర్టల్ సూచన — తాజా పెన్షన్ మొత్తం మరియు నిబంధనలను sspensions.ap.gov.in లో నిర్ధారించుకోండి.",
+        "hi": "आधिकारिक पोर्टल संदर्भ — नवीनतम पेंशन राशि और नियम sspensions.ap.gov.in पर जांचें।",
+        "en": "Official portal reference (not live-verified) — confirm current pension amounts and age/income criteria on sspensions.ap.gov.in."
+      }
+    },
+    "formFields": [
+      {
+        "id": "applicantName",
+        "label": { "te": "దరఖాస్తుదారు పేరు", "hi": "आवेदक का नाम", "en": "Applicant Full Name" },
+        "spokenPrompt": { "te": "పెన్షన్ దరఖాస్తుదారు పూర్తి పేరు చెప్పండి.", "hi": "पेंशन आवेदक का पूरा नाम बताइए।", "en": "Please say the pension applicant's full name." },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "pensionType",
+        "label": { "te": "పెన్షన్ రకం (వృద్ధాప్య / వితంతు / దివ్యాంగ)", "hi": "पेंशन प्रकार (वृद्धावस्था / विधवा / दिव्यांग)", "en": "Pension Category" },
+        "spokenPrompt": { "te": "మీకు ఏ రకమైన పెన్షన్ కావాలి? వృద్ధాప్య, వితంతు లేదా దివ్యాంగ పెన్షన్?", "hi": "आपको किस प्रकार की पेंशन चाहिए? वृद्धावस्था, विधवा या दिव्यांग?", "en": "Which pension type? Old Age, Widow, or Disability?" },
+        "type": "text",
+        "required": true
+      },
+      {
+        "id": "age",
+        "label": { "te": "వయసు", "hi": "आयु (वर्ष)", "en": "Age (Years)" },
+        "spokenPrompt": { "te": "మీ వయసు ఎంత సంవత్సరాలు?", "hi": "आपकी आयु कितने वर्ष है?", "en": "What is the applicant's age in years?" },
+        "type": "number",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "mobile",
+        "label": { "te": "మొబైల్ నంబర్", "hi": "मोबाइल नंबर", "en": "Mobile Number" },
+        "spokenPrompt": { "te": "పది అంకెల మొబైల్ నంబర్ చెప్పండి.", "hi": "दस अंकों का मोबाइल नंबर बताइए।", "en": "Please say your 10-digit mobile number." },
+        "type": "phone",
+        "required": true,
+        "readBackDigits": true
+      },
+      {
+        "id": "district",
+        "label": { "te": "జిల్లా", "hi": "जिला", "en": "District" },
+        "spokenPrompt": { "te": "మీ జిల్లా పేరు చెప్పండి.", "hi": "अपने जिले का नाम बताइए।", "en": "Please say your district." },
+        "type": "district",
+        "required": true
+      }
+    ]
+  }
+]
